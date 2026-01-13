@@ -30,19 +30,19 @@ class _OnBoardingPageState extends State<OnBoardingPage> {
       "title": "Baju Wanita",
       "subtitle": "Rekomendasi Baju Wanita lucu dan modis 2025",
       "image":
-          "https://p19-images-common-sign-sg.tokopedia-static.net/tos-maliva-i-o3syd03w52-us/3c4dd20b416044e6bdb1e68cd5561f74~tplv-o3syd03w52-resize-jpeg:200:200.webp?lk3s=97278606&x-expires=1766553691&x-signature=VmENqiNFNf6EZQHj9VfZZwvMssQ%3D&x-signature-webp=VmENqiNFNf6EZQHj9VfZZwvMssQ%3D&ect=4g"
+          "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTgc4xuUSsC2oaJcTandEEogrNsQU2wU7hSyA&s"
     },
     {
       "title": "Sepatu Cowok",
       "subtitle": "Rekomendasi Sepatu cowok keren dan kekinian 2025",
       "image":
-          "https://p16-images-sign-sg.tokopedia-static.net/tos-alisg-i-aphluv4xwc-sg/95f22d23495b40f18eb53970f0020dd5~tplv-aphluv4xwc-white-pad-v1:200:200.webp?lk3s=97278606&x-expires=1766553729&x-signature=MNPgx%2FPdFxbOqlrMK8g1RViJjkE%3D&x-signature-webp=MNPgx%2FPdFxbOqlrMK8g1RViJjkE%3D&ect=4g"
+          "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSKocHmEqasZMwtqAohhxmjsasRXJIfkix5Ew&s"
     },
     {
       "title": "Sepatu Cewek",
       "subtitle": "Rekomendasi Sepatu cewek lucu dan kekinian 2025",
       "image":
-          "https://p16-images-sign-sg.tokopedia-static.net/tos-alisg-i-aphluv4xwc-sg/00cc92b5f22745b88c545c27c0da3d34~tplv-aphluv4xwc-white-pad-v1:200:200.webp?lk3s=97278606&x-expires=1766553768&x-signature=PRdkRSji3s6y5psihCD2zXoNz98%3D&x-signature-webp=PRdkRSji3s6y5psihCD2zXoNz98%3D&ect=4g"
+          "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSjDPMOv8hgoTrCx3fr-5XXi9eLtBxHzC6a5g&s"
     },
   ];
   @override
